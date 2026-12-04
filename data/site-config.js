@@ -7,7 +7,6 @@ window.SITE = {
   name: "Jayantha Obeysekera",
   nickname: "Obey",
   email: "jobeysek@fiu.edu",
-  officePhone: "(305) 919-4119",
   cv: "files/CV_Obeysekera_2026.pdf",
 
   profiles: [
